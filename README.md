@@ -59,69 +59,69 @@ These are popular commercial continuous compliance and cloud security posture pl
 
 ## 🔓 Open-Source GitHub Projects
 
-Open-source tools for continuous compliance, CSPM, policy-as-code, Kubernetes security, and GRC automation — **sorted by GitHub stars (descending)**:
+Open-source tools for continuous compliance, CSPM, policy-as-code, Kubernetes security, and GRC automation — **sorted by GitHub_Stars (descending)**:
 
-- **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
+- **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   Comprehensive vulnerability, misconfiguration, and compliance scanner for containers, Kubernetes, IaC, and cloud environments. Apache-2.0.
 
-- **[osquery/osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery/osquery](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered operating system instrumentation, monitoring, and endpoint compliance analytics across Linux, macOS, and Windows. Apache-2.0 / GPL-2.0.
 
-- **[wazuh/wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[wazuh/wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Open-source XDR and SIEM with configuration assessment, vulnerability detection, and regulatory compliance modules (PCI-DSS, GDPR, HIPAA, NIST). GPL-2.0.
 
-- **[CISOfy/lynis](https://github.com/CISOfy/lynis)** [![GitHub stars](https://img.shields.io/github/stars/CISOfy/lynis?style=social&color=white)](https://github.com/CISOfy/lynis/stargazers)  
+- **[CISOfy/lynis](https://github.com/CISOfy/lynis)** [![GitHub_Stars](https://img.shields.io/github/stars/CISOfy/lynis?style=social&color=white)](https://github.com/CISOfy/lynis/stargazers)  
   Battle-tested security auditing, system hardening, and compliance testing tool for Linux, macOS, and Unix-based systems. GPL-3.0.
 
-- **[prowler-cloud/prowler](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+- **[prowler-cloud/prowler](https://github.com/prowler-cloud/prowler)** [![GitHub_Stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
   Leading open-source multi-cloud CSPM and compliance tool (AWS, Azure, GCP, Kubernetes, GitHub, M365) mapped to CIS, NIST, PCI-DSS, SOC 2, ISO 27001, GDPR, and HIPAA. Apache-2.0.
 
-- **[open-policy-agent/opa](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[open-policy-agent/opa](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   CNCF-graduated general-purpose Policy-as-Code engine for enforcing compliance and security guardrails across Kubernetes, CI/CD, and cloud APIs. Apache-2.0.
 
-- **[kubescape/kubescape](https://github.com/kubescape/kubescape)** [![GitHub stars](https://img.shields.io/github/stars/kubescape/kubescape?style=social&color=white)](https://github.com/kubescape/kubescape/stargazers)  
+- **[kubescape/kubescape](https://github.com/kubescape/kubescape)** [![GitHub_Stars](https://img.shields.io/github/stars/kubescape/kubescape?style=social&color=white)](https://github.com/kubescape/kubescape/stargazers)  
   CNCF Kubernetes security platform providing risk analysis, security compliance (NSA-CISA, MITRE ATT&CK, CIS), and RBAC visualization. Apache-2.0.
 
-- **[falcosecurity/falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[falcosecurity/falco](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   CNCF-graduated cloud-native runtime security and policy-based threat detection engine for continuous compliance monitoring. Apache-2.0.
 
-- **[bridgecrewio/checkov](https://github.com/bridgecrewio/checkov)** [![GitHub stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social&color=white)](https://github.com/bridgecrewio/checkov/stargazers)  
+- **[bridgecrewio/checkov](https://github.com/bridgecrewio/checkov)** [![GitHub_Stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social&color=white)](https://github.com/bridgecrewio/checkov/stargazers)  
   Static code analysis tool for Infrastructure-as-Code (Terraform, CloudFormation, Kubernetes, Helm) to catch compliance misconfigurations before deployment. Apache-2.0.
 
-- **[kyverno/kyverno](https://github.com/kyverno/kyverno)** [![GitHub stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
+- **[kyverno/kyverno](https://github.com/kyverno/kyverno)** [![GitHub_Stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
   Kubernetes-native Policy-as-Code engine for validating, mutating, and enforcing compliance policies using YAML. Apache-2.0.
 
-- **[aquasecurity/kube-bench](https://github.com/aquasecurity/kube-bench)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/kube-bench?style=social&color=white)](https://github.com/aquasecurity/kube-bench/stargazers)  
+- **[aquasecurity/kube-bench](https://github.com/aquasecurity/kube-bench)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/kube-bench?style=social&color=white)](https://github.com/aquasecurity/kube-bench/stargazers)  
   Checks Kubernetes clusters against CIS Kubernetes Benchmarks for continuous or scheduled compliance validation. Apache-2.0.
 
-- **[turbot/steampipe](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
+- **[turbot/steampipe](https://github.com/turbot/steampipe)** [![GitHub_Stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
   Query cloud APIs with SQL and run compliance benchmarks/dashboards (with Powerpipe) for custom continuous compliance reporting. AGPL-3.0.
 
-- **[nccgroup/ScoutSuite](https://github.com/nccgroup/ScoutSuite)** [![GitHub stars](https://img.shields.io/github/stars/nccgroup/ScoutSuite?style=social&color=white)](https://github.com/nccgroup/ScoutSuite/stargazers)  
+- **[nccgroup/ScoutSuite](https://github.com/nccgroup/ScoutSuite)** [![GitHub_Stars](https://img.shields.io/github/stars/nccgroup/ScoutSuite?style=social&color=white)](https://github.com/nccgroup/ScoutSuite/stargazers)  
   Open-source multi-cloud security auditing tool that gathers configuration data for manual and automated posture assessment. GPL-2.0.
 
-- **[cloudquery/cloudquery](https://github.com/cloudquery/cloudquery)** [![GitHub stars](https://img.shields.io/github/stars/cloudquery/cloudquery?style=social&color=white)](https://github.com/cloudquery/cloudquery/stargazers)  
+- **[cloudquery/cloudquery](https://github.com/cloudquery/cloudquery)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudquery/cloudquery?style=social&color=white)](https://github.com/cloudquery/cloudquery/stargazers)  
   High-performance open-source cloud asset inventory and ELT framework for building SQL-based continuous compliance lakes. MPL-2.0.
 
-- **[cloud-custodian/cloud-custodian](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
+- **[cloud-custodian/cloud-custodian](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub_Stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
   Policy-as-Code rules engine for cloud resources—define YAML policies to detect and automatically remediate non-compliant resources. Apache-2.0.
 
-- **[intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+- **[intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community)** [![GitHub_Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
   Open-source GRC workspace for risk management, compliance mapping (ISO 27001, SOC 2, NIS2, NIST), and security governance.
 
-- **[aquasecurity/cloudsploit](https://github.com/aquasecurity/cloudsploit)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/cloudsploit?style=social&color=white)](https://github.com/aquasecurity/cloudsploit/stargazers)  
+- **[aquasecurity/cloudsploit](https://github.com/aquasecurity/cloudsploit)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/cloudsploit?style=social&color=white)](https://github.com/aquasecurity/cloudsploit/stargazers)  
   Cloud security posture scanning engine that detects misconfigurations across AWS, Azure, GCP, and Oracle Cloud. Apache-2.0.
 
-- **[inspec/inspec](https://github.com/inspec/inspec)** [![GitHub stars](https://img.shields.io/github/stars/inspec/inspec?style=social&color=white)](https://github.com/inspec/inspec/stargazers)  
+- **[inspec/inspec](https://github.com/inspec/inspec)** [![GitHub_Stars](https://img.shields.io/github/stars/inspec/inspec?style=social&color=white)](https://github.com/inspec/inspec/stargazers)  
   Open-source testing and auditing framework for infrastructure and compliance-as-code. Apache-2.0.
 
-- **[trycompai/comp](https://github.com/trycompai/comp)** [![GitHub stars](https://img.shields.io/github/stars/trycompai/comp?style=social&color=white)](https://github.com/trycompai/comp/stargazers)  
+- **[trycompai/comp](https://github.com/trycompai/comp)** [![GitHub_Stars](https://img.shields.io/github/stars/trycompai/comp?style=social&color=white)](https://github.com/trycompai/comp/stargazers)  
   Open-source compliance automation platform focused on SOC 2, ISO 27001, HIPAA, and GDPR—automating evidence collection and continuous monitoring. AGPL-3.0.
 
-- **[OpenSCAP/openscap](https://github.com/OpenSCAP/openscap)** [![GitHub stars](https://img.shields.io/github/stars/OpenSCAP/openscap?style=social&color=white)](https://github.com/OpenSCAP/openscap/stargazers)  
+- **[OpenSCAP/openscap](https://github.com/OpenSCAP/openscap)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenSCAP/openscap?style=social&color=white)](https://github.com/OpenSCAP/openscap/stargazers)  
   Mature open-source SCAP-compliant security and compliance scanner for Linux systems and containers. LGPL-2.1.
 
-- **[mondoohq/cnspec](https://github.com/mondoohq/cnspec)** [![GitHub stars](https://img.shields.io/github/stars/mondoohq/cnspec?style=social&color=white)](https://github.com/mondoohq/cnspec/stargazers)  
+- **[mondoohq/cnspec](https://github.com/mondoohq/cnspec)** [![GitHub_Stars](https://img.shields.io/github/stars/mondoohq/cnspec?style=social&color=white)](https://github.com/mondoohq/cnspec/stargazers)  
   Open-source cloud-native security and policy tool assessing compliance across clouds, Kubernetes, containers, endpoints, SaaS, and IaC. BSL-1.1.
 
 > 💡 **Quick Stack Recommendations**:  
@@ -139,7 +139,7 @@ Contributions are welcome and encouraged!
 
 1. Fork the repository
 2. Add a new tool under the appropriate section (keep SaaS and Open-Source strictly separate)
-3. Use the same format: **Name** + star badge (for open-source) — short description + key features + license/link
+3. Use the same format: **Name** + Stars_Badge (for open-source) — short description + key features + license/link
 4. Prefer actively maintained projects with clear documentation and real continuous/scheduled compliance capabilities
 5. Submit a Pull Request
 
@@ -174,3 +174,12 @@ Compliance is ultimately the responsibility of the organization. Open-source too
 ---
 
 **Made with ❤️ for the open-source security & compliance community**
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Continuous-Compliance-Monitoring&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Continuous-Compliance-Monitoring_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Continuous-Compliance-Monitoring_growth.svg">
+  </picture>
+</a>
